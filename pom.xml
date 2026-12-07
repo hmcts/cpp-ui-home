@@ -8,7 +8,7 @@
     </parent>
     <groupId>uk.gov.moj.cpp.home</groupId>
     <artifactId>ui-home</artifactId>
-    <version>19.0.15-BULK-RESULT-SNAPSHOT</version>
+    <version>19.0.16-BULK-RESULT-SNAPSHOT</version>
     <packaging>pom</packaging>
     <properties>
         <protractor.baseUrl>http://localhost:4650</protractor.baseUrl>
